@@ -1,3 +1,9 @@
+## 2026 年 12 月论文复现实验
+
+[原始 L-BFGS 子问题精度实验](anor_20261218/README.zh-CN.md) · [英文说明与图表索引](anor_20261218/README.md) · [结论和适用范围](anor_20261218/SCOPE.md)
+
+在仓库根目录运行 `python anor_20261218/reproduce.py verify` 即可检查新实验。该目录包含独立的环境配置、源码快照、原始记录、失败案例和消融结果。以下为历史批次。
+
 > **v2.2.0 更新：**新增108次正式测量，105次达标，3次超时。已独立复核全部原问题间隙。新P-CONT-D保留理论保障并减少参考求值，但没有消除嵌套SSN成本。四组精确包络对照中FBE-LBFGS均比P-CONT-D中位时间低，R-FISTA又低于二者。没有声称已达到投稿原创性门槛。
 >
 > [复现说明](docs/GUARD_BENCHMARKS.md) · [保障结果](docs/GUARD_RESULTS.md) · [FBE结果](docs/FBE_RESULTS.md) · [投稿限制审查](docs/RESEARCH_AUDIT_v2.2.md)。旧批次完整保留。

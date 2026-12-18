@@ -1,0 +1,6 @@
+# Match the bytes hashed by the experiment drivers, including Windows JSON lines.
+* -text
+*.npz binary
+*.zip binary
+*.jsonl linguist-generated=true
+*.npz linguist-generated=true

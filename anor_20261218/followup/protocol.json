@@ -1,0 +1,43 @@
+{
+  "seeds": [
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "prior": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "outer": [
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "ratios": [
+    0.02,
+    0.1,
+    0.5
+  ],
+  "wdbc": "d606af411f3e5be8a317a5a8b652b425aaf0ff38ca683d5327ffff94c3695f4a",
+  "methods": [
+    "Direct",
+    "Geom",
+    "Reset",
+    "Wait",
+    "FBE",
+    "APG"
+  ],
+  "start": 1797582870.0609007,
+  "hashes": {
+    "model.py": "fd01f119ee708606636c7e4c47342c126eca5defe6224ae6a5981b963133c6fe",
+    "experiments.py": "3601c05fadf9bbd18c4a7bed22bb84a01230b21ddb0f62ca8979d66437cf6296",
+    "followup.py": "621da1916596ffd84f3252acdaf41d13e81e7a6eb02bb757b8d2dae9d80d15f6"
+  }
+}

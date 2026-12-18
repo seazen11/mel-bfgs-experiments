@@ -1,5 +1,11 @@
 # MEL-BFGS experiments
 
+## December 2026 reproducibility package
+
+[Certifying Original L-BFGS Subproblems after Moreau Smoothing](anor_20261218/README.md) · [中文复现指南](anor_20261218/README.zh-CN.md) · [Results and limitations](anor_20261218/SCOPE.md)
+
+Run `python anor_20261218/reproduce.py verify` from the repository root to check the new experiments. The study includes the raw runs, failed attempts, ablations and source snapshots. Use its own driver and requirements file for the December results. The earlier studies below retain their original protocols.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](requirements.txt)
 

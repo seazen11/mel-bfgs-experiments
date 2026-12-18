@@ -1,0 +1,23 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "blas": "0.3.30",
+  "threads": 1,
+  "pilot": false,
+  "methods": [
+    "APG",
+    "Direct",
+    "Fixed",
+    "Tight",
+    "Geom",
+    "Reset",
+    "FBE"
+  ],
+  "start": 1797582484.568298,
+  "hashes": {
+    "experiments.py": "3601c05fadf9bbd18c4a7bed22bb84a01230b21ddb0f62ca8979d66437cf6296",
+    "model.py": "5e688429f8c540f4a772c12f723662b60d99e9e4d1d363ac430f2ea4427c2455"
+  }
+}
